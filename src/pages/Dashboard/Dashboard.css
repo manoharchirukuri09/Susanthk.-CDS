@@ -1,0 +1,93 @@
+.dashboard-page { display: flex; flex-direction: column; gap: 1.5rem; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.dash-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .dash-row { grid-template-columns: 1fr; }
+}
+
+.card-heading {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+/* Summary */
+.summary-list { display: flex; flex-direction: column; gap: 10px; }
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.summary-key { font-size: 0.82rem; color: var(--text-secondary); }
+.summary-val { font-size: 0.85rem; font-weight: 500; color: var(--text-primary); }
+
+/* Breakdown */
+.no-data { font-size: 0.82rem; color: var(--text-muted); }
+.breakdown-list { display: flex; flex-direction: column; gap: 12px; }
+
+.breakdown-item { display: flex; flex-direction: column; gap: 5px; }
+
+.breakdown-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.breakdown-name { font-size: 0.82rem; color: var(--text-primary); }
+.breakdown-val  { font-size: 0.8rem; }
+
+.breakdown-bar-wrap {
+  height: 4px;
+  background: var(--bg-elevated);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.breakdown-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.bar-green { background: var(--accent-green); }
+.bar-red   { background: var(--accent-red); }
+
+/* Sessions */
+.session-list { display: flex; flex-direction: column; gap: 2px; }
+
+.session-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 8px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition);
+}
+.session-item:hover { background: var(--bg-elevated); }
+
+.session-date { font-size: 0.82rem; color: var(--text-primary); }
+.session-sub  { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
+
+.session-vals {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.82rem;
+}

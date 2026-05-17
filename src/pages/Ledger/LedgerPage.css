@@ -1,0 +1,47 @@
+.ledger-page { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.ledger-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.ledger-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 600px) {
+  .ledger-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .toolbar-left, .toolbar-right {
+    justify-content: space-between;
+  }
+  .toolbar-left .btn, .toolbar-right .btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+.ledger-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+.ledger-hint strong {
+  color: var(--text-secondary);
+  font-weight: 600;
+}

@@ -1,0 +1,43 @@
+.stat-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.25rem;
+  transition: border-color var(--transition);
+}
+
+.stat-card:hover { border-color: var(--border-medium); }
+
+.stat-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.stat-sub {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.stat-green .stat-value { color: var(--accent-green); }
+.stat-blue  .stat-value { color: var(--accent-blue); }
+.stat-amber .stat-value { color: var(--accent-amber); }
+.stat-red   .stat-value { color: var(--accent-red); }
+.stat-teal  .stat-value { color: var(--accent-teal); }
+
+.stat-green { border-left: 3px solid var(--accent-green); }
+.stat-blue  { border-left: 3px solid var(--accent-blue); }
+.stat-amber { border-left: 3px solid var(--accent-amber); }
+.stat-red   { border-left: 3px solid var(--accent-red); }
+.stat-teal  { border-left: 3px solid var(--accent-teal); }

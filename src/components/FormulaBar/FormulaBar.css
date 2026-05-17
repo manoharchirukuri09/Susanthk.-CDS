@@ -1,0 +1,27 @@
+.formula-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.25rem;
+}
+
+.formula-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border-radius: 100px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.chip-label { font-weight: 500; }
+.chip-eq    { color: var(--text-muted); }
+.chip-formula { color: var(--text-secondary); }
+
+.chip-green .chip-label { color: var(--accent-green); }
+.chip-blue  .chip-label { color: var(--accent-blue); }
+.chip-amber .chip-label { color: var(--accent-amber); }
+.chip-teal  .chip-label { color: var(--accent-teal); }
