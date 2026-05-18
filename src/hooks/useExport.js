@@ -2,7 +2,10 @@ import * as XLSX from "xlsx";
 import { calcRow } from "../context/LedgerContext";
 
 export function useExport() {
-  const downloadExcel = (rows, totals, filename = "calculation_report") => {
+  const downloadExcel = (rows, totals, defaultFilename = "calculation_report") => {
+    const filename = window.prompt("Enter file name:", defaultFilename);
+    if (!filename) return;
+
     const data = rows.map((row, i) => {
       const c = calcRow(row);
       return {
@@ -46,7 +49,7 @@ export function useExport() {
 
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, "Ledger");
-    XLSX.writeFile(wb, `${filename}_${Date.now()}.xlsx`);
+    XLSX.writeFile(wb, `${filename}.xlsx`);
   };
 
   return { downloadExcel };
